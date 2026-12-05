@@ -1,803 +1,533 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nirav Panchal — Senior AI/ML &amp; Data Engineer</title>
+    <meta name="description" content="Nirav Panchal is a Senior AI/ML &amp; Data Engineer at TCS building RAG platforms, MCP servers, Databricks &amp; PySpark pipelines and MLOps on AWS. Databricks &amp; AWS certified.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:title" content="Nirav Panchal — Senior AI/ML &amp; Data Engineer">
+    <meta property="og:description" content="GenAI · RAG · Agentic AI · Databricks · PySpark · AWS">
+    <meta property="og:image" content="./image/my_profile_photo.jpg">
 
-    <!-- Resource hints -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons (non-blocking) -->
-    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" as="style" onload="this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"></noscript>
-    <!-- Site CSS -->
-    <link href="./css/style.css" rel="stylesheet">
-    <!-- Chatbot CSS -->
-    <link href="./css/chatbot.css" rel="stylesheet">
-    <!-- Theme Toggle CSS -->
-    <link href="./css/theme.css?v=1.0" rel="stylesheet">
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+      (function () {
+        var t = localStorage.getItem('theme') ||
+          (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
 
-    <title>Nirav Panchal | Backend | DevOps | Data | AI/ML Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/chatbot.css">
+    <link rel="stylesheet" href="./css/portfolio.css?v=2.0">
   </head>
   <body>
 
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
-      <div class="container">
-        <a class="navbar-brand fw-bold" href="#home"><i class="bi bi-code-slash"></i> Nirav <span class="text-danger">Panchal</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link active" href="#home"><i class="bi bi-house-door"></i> Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about"><i class="bi bi-person"></i> About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#experience"><i class="bi bi-briefcase"></i> Experience</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#skills"><i class="bi bi-terminal"></i> Skills</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#competitive-programming"><i class="bi bi-trophy"></i> Coding</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#projects"><i class="bi bi-folder-check"></i> Projects</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#certifications"><i class="bi bi-award"></i> Certifications</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact"><i class="bi bi-envelope"></i> Contact</a>
-            </li>
-          </ul>
+    <!-- Navigation -->
+    <header class="site-nav" id="nav">
+      <div class="container-narrow">
+        <a class="brand" href="#home" aria-label="Nirav Panchal — home">
+          <span class="brand-mark">NP</span>
+          <span>Nirav Panchal</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+            <i class="bi bi-moon theme-icon-light"></i>
+            <i class="bi bi-sun theme-icon-dark"></i>
+          </button>
+          <a class="btn-x btn-x-primary btn-x-sm nav-cta" href="./ai_ml_data_engineer_resume_nirav_panchal.pdf" target="_blank" rel="noopener">
+            Resume <i class="bi bi-arrow-up-right"></i>
+          </a>
+          <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <i class="bi bi-list"></i>
+          </button>
         </div>
       </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-      <div class="container h-100">
-        <div class="row h-100 align-items-center justify-content-center">
-          <div class="col-lg-8 text-center">
-            <div class="animate-fade-in">
-              <h1 class="display-2 fw-bold mb-3 hero-name">Nirav Panchal</h1>
-              
-              <!-- Animated role text -->
-              <div class="role-animator mb-4">
-                <h2 class="fs-3 fw-bold mb-2">
-                  <span class="job-title">Backend Developer</span>
-                  <span class="job-title">DevOps Engineer</span>
-                  <span class="job-title">Data Engineer</span>
-                  <span class="job-title">AI/ML Engineer</span>
-                  <span class="cursor">|</span>
-                </h2>
-                <p class="text-secondary-gray hero-sub">
-                  <i class="bi bi-lightning-charge"></i> Backend • DevOps • Data Engineering • AI/ML
-                </p>
-              </div>
-              
-              <p class="lead-custom mb-4">
-                I design and deliver scalable backend systems, cloud infrastructure, data pipelines, and AI/ML solutions. 
-                My work focuses on building robust microservices, automating deployments, processing big data, and developing intelligent systems that drive business value.
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="container-narrow">
+          <div class="hero-grid">
+            <div>
+              <div class="status-pill"><span class="status-dot"></span> Open to new opportunities</div>
+              <h1 class="hero-title">Nirav Panchal</h1>
+              <p class="hero-role">
+                <span class="typed" id="typed">Senior AI/ML &amp; Data Engineer</span><span class="caret" aria-hidden="true"></span>
               </p>
-              <div class="d-flex gap-3 justify-content-center flex-wrap">
-                <a href="#projects" class="btn btn-danger btn-lg px-5 hero-btn"><i class="bi bi-arrow-right"></i> View My Work</a>
-                <a href="https://1drv.ms/b/c/8b85c3f631b6dba7/IQDNMqbFrmuvSIZMgqJVZVouAaqVgRKtVSASaXwUE56IscY?e=GpiFbX" class="btn btn-outline-danger btn-lg px-5 hero-btn" target="_blank" rel="noopener noreferrer" aria-label="View or download resume in new tab"><i class="bi bi-download"></i> Download Resume</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-5 bg-section-light">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-person-badge"></i> About Me</h2>
-          <p class="lead text-muted">Professional Background & Core Expertise</p>
-        </div>
-
-        <div class="row align-items-center g-5">
-          <div class="col-lg-4 text-center">
-            <img src="./image/linkedin_profile_image.png" loading="lazy" decoding="async" fetchpriority="high" width="280" height="280" class="img-fluid rounded-circle shadow-lg profile-border profile-img" alt="Nirav Panchal">
-          </div>
-          <div class="col-lg-8">
-            <div class="card border-0 shadow-lg">
-              <div class="card-body p-4">
-                <h3 class="card-title fs-4 fw-bold mb-2">Software Engineer</h3>
-                <p class="text-danger fw-bold mb-3" style="font-size: 1rem;">Tata Consultancy Services (TCS)</p>
-                
-                <p class="mb-4 text-secondary-gray" style="line-height: 1.8; font-size: 1.05rem;">
-                  I am a committed software professional with extensive expertise in designing and implementing enterprise-grade solutions. 
-                  My specialization encompasses full-stack development, microservices architecture, and cloud-native applications.
-                </p>
-
-                <div class="highlights mb-4">
-                  <h5 class="fw-bold mb-3 text-primary-dark">Core Competencies:</h5>
-                  <div class="row">
-                    <div class="col-md-6">
-                      <ul class="list-unstyled">
-                        <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> <strong>Backend Development:</strong> Python (Django & FastAPI & Flask), Java (SpringBoot)</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> <strong>Frontend Technologies:</strong> React</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> <strong>Database Management:</strong> SQL, NoSQL, Cloud DBs</li>
-                      </ul>
-                    </div>
-                    <div class="col-md-6">
-                      <ul class="list-unstyled">
-                        <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> <strong>Cloud Platforms:</strong> AWS, Azure</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> <strong>DevOps & CI/CD:</strong> Terraform, Docker, Kubernetes</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> <strong>System Architecture:</strong> Scalability & Performance</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="row g-3">
-                  <div class="col-md-6">
-                    <!-- Updated: point to assets/resume.pdf so download works site-wide -->
-                    <a href="assets/resume.pdf" class="btn btn-danger btn-lg w-100" target="_blank" rel="noopener" download><i class="bi bi-download"></i> Download Resume</a>
-                  </div>
-                  <div class="col-md-6">
-                    <a href="#contact" class="btn btn-outline-danger btn-lg w-100"><i class="bi bi-chat-dots"></i> Get in Touch</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="py-5 bg-section-white">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-briefcase"></i> Professional Experience</h2>
-          <p class="lead text-muted">Career Progression & Academic Foundation</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-8 mx-auto">
-            <!-- Current Role -->
-            <div class="card border-0 shadow-lg mb-4 experience-card">
-              <div class="card-body p-4">
-                <div class="d-flex justify-content-between align-items-start mb-3">
-                  <div>
-                    <h4 class="fw-bold mb-1">
-                      <i class="bi bi-building text-danger me-2"></i> Tata Consultancy Services
-                    </h4>
-                    <p class="text-muted mb-0" style="font-size: 1rem;">Software Engineer</p>
-                  </div>
-                  <span class="badge bg-danger fs-6">Current Position</span>
-                </div>
-                <p class="text-muted mb-3"><i class="bi bi-calendar-event me-2"></i> 2021 - Present</p>
-                <p class="mb-3 text-secondary-gray" style="line-height: 1.8;">
-                  Lead development initiatives on enterprise applications serving Fortune 500 clients. 
-                  Architect scalable microservices, optimize system performance, and mentor junior developers on best practices.
-                </p>
-                <div>
-                  <strong class="d-block mb-2 text-primary-dark">Key Achievements:</strong>
-                  <ul class="mb-0 text-secondary-gray" style="line-height: 1.8;">
-                    <li>Designed and deployed cloud-native applications reducing operational costs by 35%</li>
-                    <li>Implemented CI/CD pipelines improving deployment efficiency by 50%</li>
-                    <li>Led cross-functional team of 8 developers on critical client project</li>
-                    <li>Enhanced application performance by optimizing database queries and caching strategies</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- Education -->
-            <div class="card border-0 shadow-lg experience-card">
-              <div class="card-body p-4">
-                <h4 class="fw-bold mb-4"><i class="bi bi-mortarboard text-danger me-2"></i> Education</h4>
-                
-                <div class="mb-4 pb-4 border-bottom">
-                  <h5 class="fw-bold mb-1 text-primary-dark">Bachelor of Technology in Information Technology</h5>
-                  <p class="text-danger mb-2 fw-bold">L.D. College of Engineering (LDCE), Ahmedabad</p>
-                  <p class="text-muted mb-2"><i class="bi bi-calendar-event me-2"></i> 2017 - 2021</p>
-                  <p class="mb-0 text-secondary-gray" style="line-height: 1.7;">
-                    Graduated with distinction, maintaining strong academic performance throughout coursework in 
-                    Data Structures, Algorithms, Database Management, and Software Engineering principles.
-                  </p>
-                </div>
-
-                <div>
-                  <h5 class="fw-bold mb-2 text-primary-dark">Technical Foundation</h5>
-                  <ul class="mb-0 text-secondary-gray" style="line-height: 1.8;">
-                    <li>Advanced understanding of computer science fundamentals and algorithm optimization</li>
-                    <li>Hands-on experience with enterprise development methodologies and frameworks</li>
-                    <li>Participated in multiple hackathons and technical competitions</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="py-5 bg-section-light">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-terminal"></i> Technical Skills</h2>
-          <p class="lead text-muted">Expertise & Professional Proficiencies</p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <div class="skill-icon mb-3">
-                <img src="./image/icons/Software-Development/Backend/springboot.png" alt="Spring Boot" class="skill-img" style="max-height: 60px;">
-              </div>
-              <h4 class="fw-bold mb-3 text-primary-dark">Backend Development</h4>
-              <ul class="list-unstyled small text-secondary-gray" style="line-height: 1.8;">
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Python (Django, Flask, FastAPI)</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Java (Spring Boot)</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <div class="skill-icon mb-3">
-                <img src="./image/icons/Software-Development/DevOps/docker.svg" alt="DevOps" class="skill-img" style="max-height: 60px;">
-              </div>
-              <h4 class="fw-bold mb-3 text-primary-dark">DevOps Engineering</h4>
-              <ul class="list-unstyled small text-secondary-gray" style="line-height: 1.8;">
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Docker & Kubernetes</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> AWS & Azure Cloud</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> CI/CD (Jenkins, ArgoCD)</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> AWS CloudFormation & Terraform</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <div class="skill-icon mb-3">
-                <img src="./image/icons/Software-Development/Data-Science/pytorch.svg" alt="AI/ML" class="skill-img" style="max-height: 60px;">
-              </div>
-              <h4 class="fw-bold mb-3 text-primary-dark">AI/ML Engineering</h4>
-              <ul class="list-unstyled small text-secondary-gray" style="line-height: 1.8;">
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> TensorFlow & PyTorch</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Scikit-learn & Pandas</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> NLP & Computer Vision</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Model Training & Deployment</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Deep Learning</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <div class="skill-icon mb-3">
-                <img src="./image/icons/Software-Development/Database/postgresql.svg" alt="Data Engineering" class="skill-img" style="max-height: 60px;">
-              </div>
-              <h4 class="fw-bold mb-3 text-primary-dark">Data Engineering</h4>
-              <ul class="list-unstyled small text-secondary-gray" style="line-height: 1.8;">
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Apache Spark - PySpark & Databricks</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Airflow & ETL Pipelines</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <div class="skill-icon mb-3">
-                <img src="./image/icons/Software-Development/Database/mongodb.svg" alt="Databases" class="skill-img" style="max-height: 60px;">
-              </div>
-              <h4 class="fw-bold mb-3 text-primary-dark">Database Management</h4>
-              <ul class="list-unstyled small text-secondary-gray" style="line-height: 1.8;">
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> SQL (PostgreSQL, MySQL)</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> NoSQL (MongoDB, Redis)</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> DynamoDB</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Elasticsearch</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Query Optimization</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="skill-card">
-              <div class="skill-icon mb-3">
-                <img src="./image/icons/Software-Development/Programming-Language/python.svg" alt="Languages" class="skill-img" style="max-height: 60px;">
-              </div>
-              <h4 class="fw-bold mb-3 text-primary-dark">Programming Languages</h4>
-              <ul class="list-unstyled small text-secondary-gray" style="line-height: 1.8;">
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Python & Java & SQL & PL/SQL</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> JavaScript</li>
-                <li class="mb-2"><i class="bi bi-check-circle text-danger"></i> Bash Scripting</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Competitive Programming Section -->
-    <section id="competitive-programming" class="py-5 bg-section-white">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-trophy"></i> Competitive Programming</h2>
-          <p class="lead text-muted">300+ DSA and Problem Solving Achievements</p>
-        </div>
-
-        <div class="row justify-content-center mb-4">
-          <div class="col-lg-10">
-            <div class="card border-0 shadow-lg">
-              <div class="card-body p-4">
-                <h4 class="fw-bold mb-4 text-center text-primary-dark">
-                  <i class="bi bi-code-square text-danger"></i> Problem Solving Statistics
-                </h4>
-                <p class="text-center lead mb-4">
-                  Solved <strong class="text-danger">300+</strong> Data Structures & Algorithms problems across multiple competitive programming platforms
-                </p>
-                
-                <div class="row g-3">
-                  <div class="col-md-6 col-lg-3">
-                    <a href="https://leetcode.com/u/niravpanchal/" target="_blank" class="text-decoration-none">
-                      <div class="card border-0 bg-light h-100 hover-shadow">
-                        <div class="card-body text-center p-3">
-                          <img src="./image/icons/social/leetcode.svg" alt="LeetCode" style="height: 40px;" class="mb-2">
-                          <h6 class="fw-bold mb-1">LeetCode</h6>
-                          <small class="text-muted">Problem Solving</small>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-
-                  <div class="col-md-6 col-lg-3">
-                    <a href="https://auth.geeksforgeeks.org/user/niravpanchal11/" target="_blank" class="text-decoration-none">
-                      <div class="card border-0 bg-light h-100 hover-shadow">
-                        <div class="card-body text-center p-3">
-                          <img src="./image/icons/social/geeks-for-geeks.svg" alt="GeeksForGeeks" style="height: 40px;" class="mb-2">
-                          <h6 class="fw-bold mb-1">GeeksForGeeks</h6>
-                          <small class="text-muted">DSA Practice</small>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-
-                  <div class="col-md-6 col-lg-3">
-                    <a href="https://codeforces.com/profile/Nirav_11" target="_blank" class="text-decoration-none">
-                      <div class="card border-0 bg-light h-100 hover-shadow">
-                        <div class="card-body text-center p-3">
-                          <img src="./image/icons/social/codeforces.svg" alt="CodeForces" style="height: 40px;" class="mb-2">
-                          <h6 class="fw-bold mb-1">CodeForces</h6>
-                          <small class="text-muted">Competitive Coding</small>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-
-                  <div class="col-md-6 col-lg-3">
-                    <a href="https://www.hackerrank.com/profile/niravpanchal11" target="_blank" class="text-decoration-none">
-                      <div class="card border-0 bg-light h-100 hover-shadow">
-                        <div class="card-body text-center p-3">
-                          <img src="./image/icons/social/hackerrank.svg" alt="HackerRank" style="height: 40px;" class="mb-2">
-                          <h6 class="fw-bold mb-1">HackerRank</h6>
-                          <small class="text-muted">Challenges</small>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-
-                  <div class="col-md-6 col-lg-3">
-                    <a href="https://www.codechef.com/users/nirav_11" target="_blank" class="text-decoration-none">
-                      <div class="card border-0 bg-light h-100 hover-shadow">
-                        <div class="card-body text-center p-3">
-                          <img src="./image/icons/social/codechef.svg" alt="CodeChef" style="height: 40px;" class="mb-2">
-                          <h6 class="fw-bold mb-1">CodeChef</h6>
-                          <small class="text-muted">Contests</small>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-
-                  <div class="col-md-6 col-lg-3">
-                    <a href="https://www.hackerearth.com/@niravpanchal9980" target="_blank" class="text-decoration-none">
-                      <div class="card border-0 bg-light h-100 hover-shadow">
-                        <div class="card-body text-center p-3">
-                          <img src="./image/icons/social/hackerearth.svg" alt="HackerEarth" style="height: 40px;" class="mb-2">
-                          <h6 class="fw-bold mb-1">HackerEarth</h6>
-                          <small class="text-muted">Competitions</small>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="mt-4 p-3 bg-light rounded">
-                  <h6 class="fw-bold mb-2"><i class="bi bi-star-fill text-warning"></i> Key Strengths:</h6>
-                  <ul class="mb-0 small">
-                    <li>Data Structures & Algorithms</li>
-                    <li>Dynamic Programming & Greedy Algorithms</li>
-                    <li>Graph Theory & Tree Traversals</li>
-                    <li>Time & Space Complexity Optimization</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-5 bg-section-light">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-folder-check"></i> Featured Projects</h2>
-          <p class="lead text-muted">Showcasing Technical Excellence & Innovation</p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-md-6">
-            <div class="card border-0 shadow-lg h-100 overflow-hidden project-card">
-              <img src="./image/workanalytics.jpg" class="card-img-top project-img" alt="Work Analytics">
-              <div class="card-body d-flex flex-column p-4">
-                <h5 class="card-title fw-bold mb-2"><i class="bi bi-bar-chart text-danger me-2"></i>Work Analytics Platform</h5>
-                <p class="text-muted small mb-3" style="font-size: 0.9rem;">Enterprise Employee Performance Management System</p>
-                <p class="card-text flex-grow-1 mb-3 text-secondary-gray" style="font-size: 0.95rem; line-height: 1.8;">
-                  Engineered a comprehensive analytics platform leveraging Deep Learning and IoT technology to monitor employee productivity metrics in real-time. 
-                  The system provides actionable insights for organizational efficiency optimization across multiple departments.
-                </p>
-                <div>
-                  <p class="small mb-3 text-secondary-gray"><strong>Tech Stack:</strong> Python, TensorFlow, React, PostgreSQL, AWS</p>
-                  <a href="https://github.com/niravpanchal11/WorkAnalytics" class="btn btn-danger btn-sm" target="_blank">
-                    <i class="bi bi-github me-2"></i> View Repository
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="card border-0 shadow-lg h-100 overflow-hidden project-card">
-              <img src="./image/employeeadministrationsystem.png" class="card-img-top project-img" alt="Employee Administration System">
-              <div class="card-body d-flex flex-column p-4">
-                <h5 class="card-title fw-bold mb-2"><i class="bi bi-person-check text-danger me-2"></i>Employee Management Suite</h5>
-                <p class="text-muted small mb-3" style="font-size: 0.9rem;">Integrated Human Resources & Operations Platform</p>
-                <p class="card-text flex-grow-1 mb-3 text-secondary-gray" style="font-size: 0.95rem; line-height: 1.8;">
-                  Developed an enterprise-grade HR management system designed to streamline employee records, attendance tracking, 
-                  performance evaluations, and payroll processing. Features advanced reporting and compliance management capabilities.
-                </p>
-                <div>
-                  <p class="small mb-3 text-secondary-gray"><strong>Tech Stack:</strong> Java, SpringBoot, Angular, MySQL, Docker</p>
-                  <a href="https://github.com" class="btn btn-danger btn-sm" target="_blank">
-                    <i class="bi bi-github me-2"></i> View Repository
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row mt-5">
-          <div class="col-12 text-center">
-            <p class="text-muted mb-3" style="font-size: 1.05rem;">Interested in collaborating? Let's discuss your project requirements.</p>
-            <a href="#contact" class="btn btn-danger btn-lg"><i class="bi bi-arrow-right"></i> Start a Project</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="py-5 bg-section-light">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-award"></i> Certifications & Achievements</h2>
-          <p class="lead text-secondary-gray">Professional certifications, competitive programming, and technical accomplishments</p>
-        </div>
-
-        <div class="row g-4 mb-5">
-          <div class="col-md-6 col-lg-4">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <div class="d-flex align-items-start mb-3">
-                  <i class="bi bi-patch-check-fill text-danger fs-1 me-3"></i>
-                  <div>
-                    <h5 class="card-title fw-bold mb-1">AWS Certified Data Engineer – Associate</h5>
-                    <p class="small text-danger fw-bold mb-1">Amazon Web Services</p>
-                    <p class="small text-muted mb-0">DEA-C01 | 2024</p>
-                  </div>
-                </div>
-                <p class="small text-secondary-gray mb-3">
-                  Validates expertise in designing, building, securing, and maintaining data engineering solutions on AWS.
-                </p>
-                <a href="https://www.credly.com/badges/449584f8-1c45-424d-bbef-3ef803aa3172/public_url" class="btn btn-outline-danger btn-sm w-100" target="_blank" rel="noopener" aria-label="View AWS Data Engineer credential">
-                  <i class="bi bi-box-arrow-up-right me-2"></i>View Credential
+              <p class="hero-lead">
+                I build production GenAI systems — RAG platforms, MCP servers and agentic workflows — and the
+                Databricks, PySpark and AWS data pipelines that power them. Currently at
+                <strong>Tata Consultancy Services</strong>.
+              </p>
+              <div class="hero-actions">
+                <a href="#experience" class="btn-x btn-x-primary">View my work <i class="bi bi-arrow-right"></i></a>
+                <a href="./ai_ml_data_engineer_resume_nirav_panchal.pdf" class="btn-x btn-x-ghost" target="_blank" rel="noopener">
+                  <i class="bi bi-file-earmark-text"></i> Download resume
                 </a>
               </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <div class="d-flex align-items-start mb-3">
-                  <i class="bi bi-patch-check-fill text-danger fs-1 me-3"></i>
-                  <div>
-                    <h5 class="card-title fw-bold mb-1">AWS Certified Developer – Associate</h5>
-                    <p class="small text-danger fw-bold mb-1">Amazon Web Services</p>
-                    <p class="small text-muted mb-0">DVA-C02 | 2026</p>
-                  </div>
-                </div>
-                <p class="small text-secondary-gray mb-3">
-                  Demonstrates proficiency in developing, deploying, and debugging cloud-based applications using AWS services.
-                </p>
-                <a href="https://www.credly.com/badges/4d1ac376-cba4-412c-9c3d-c1d64e18d64a/public_url" class="btn btn-outline-danger btn-sm w-100" target="_blank" rel="noopener" aria-label="View AWS Developer credential">
-                  <i class="bi bi-box-arrow-up-right me-2"></i>View Credential
-                </a>
+              <div class="hero-social">
+                <a href="https://www.linkedin.com/in/niravpanchal11" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/niravpanchal11" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                <a href="https://medium.com/@niravpanchal11" target="_blank" rel="noopener" aria-label="Medium"><i class="bi bi-medium"></i></a>
+                <a href="mailto:niravpanchal9980@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
               </div>
             </div>
+
+            <div class="hero-visual">
+              <div class="portrait">
+                <img src="./image/my_profile_photo.jpg" width="1280" height="1280" fetchpriority="high" alt="Nirav Panchal presenting at a technical session">
+              </div>
+              <div class="float-chip chip-1"><i class="bi bi-patch-check-fill"></i><div>4× Certified<small>Databricks · AWS</small></div></div>
+              <div class="float-chip chip-2"><i class="bi bi-stars"></i><div>GenAI &amp; Data<small>RAG · MCP · Lakehouse</small></div></div>
+            </div>
           </div>
 
-          <div class="col-md-6 col-lg-4">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <div class="d-flex align-items-start mb-3">
-                  <i class="bi bi-patch-check-fill text-danger fs-1 me-3"></i>
-                  <div>
-                    <h5 class="card-title fw-bold mb-1">AWS Certified AI Practitioner</h5>
-                    <p class="small text-danger fw-bold mb-1">Amazon Web Services</p>
-                    <p class="small text-muted mb-0">AIF-C01 | 2024</p>
-                  </div>
-                </div>
-                <p class="small text-secondary-gray mb-3">
-                  Validates understanding of AI/ML concepts, AWS AI/ML services, and responsible AI practices.
+          <div class="stats">
+            <div class="stat"><div class="stat-num">5+</div><div class="stat-label">Years in industry</div></div>
+            <div class="stat"><div class="stat-num">1TB+</div><div class="stat-label">Data processed daily</div></div>
+            <div class="stat"><div class="stat-num">10K+</div><div class="stat-label">Docs indexed for RAG</div></div>
+            <div class="stat"><div class="stat-num">$120K+</div><div class="stat-label">Annual cloud savings</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section section-alt">
+        <div class="container-narrow">
+          <div class="about-grid">
+            <div class="reveal">
+              <span class="eyebrow">About</span>
+              <h2 class="section-title">From raw data to production AI.</h2>
+              <div class="about-text">
+                <p>
+                  I'm a <strong>Senior AI/ML &amp; Data Engineer</strong> at Tata Consultancy Services, where I design
+                  enterprise <strong>Retrieval-Augmented Generation</strong> platforms, custom <strong>MCP servers</strong>
+                  and LLM integrations that turn company knowledge and systems into AI-callable tools.
                 </p>
-                <a href="https://www.credly.com/badges/2a17b722-0583-467e-b3a7-27cd2df924e1/public_url" class="btn btn-outline-danger btn-sm w-100" target="_blank" rel="noopener" aria-label="View AWS AI Practitioner credential">
-                  <i class="bi bi-box-arrow-up-right me-2"></i>View Credential
-                </a>
+                <p>
+                  Underneath the AI is solid data engineering: <strong>Databricks</strong> and <strong>PySpark</strong>
+                  lakehouse pipelines, AWS Glue ETL, Airflow orchestration and data-quality frameworks — shipped with
+                  MLOps, Kubernetes and CI/CD so everything runs reliably in production.
+                </p>
+                <p>
+                  I also lead teams of 8–10 engineers as Team &amp; Tech Lead, owning architecture, sprint planning and mentoring.
+                </p>
+              </div>
+              <div class="hero-actions" style="margin: 1.8rem 0 0;">
+                <a href="#contact" class="btn-x btn-x-primary">Get in touch</a>
+                <a href="#skills" class="btn-x btn-x-ghost">See my toolkit</a>
+              </div>
+            </div>
+
+            <div class="comp-list reveal">
+              <div class="card-x comp-item">
+                <div class="comp-icon"><i class="bi bi-stars"></i></div>
+                <div><h3>Generative &amp; Agentic AI</h3><p>RAG, LangChain, Pinecone, LLM APIs, Bedrock, MCP (FastMCP)</p></div>
+              </div>
+              <div class="card-x comp-item">
+                <div class="comp-icon"><i class="bi bi-diagram-3"></i></div>
+                <div><h3>Data Engineering</h3><p>Databricks, PySpark, Delta Lake, AWS Glue, Airflow, Redshift</p></div>
+              </div>
+              <div class="card-x comp-item">
+                <div class="comp-icon"><i class="bi bi-cpu"></i></div>
+                <div><h3>MLOps</h3><p>SageMaker Pipelines, Step Functions, model versioning &amp; retraining</p></div>
+              </div>
+              <div class="card-x comp-item">
+                <div class="comp-icon"><i class="bi bi-cloud-check"></i></div>
+                <div><h3>Cloud &amp; Platform</h3><p>AWS, EKS, Terraform, CDK, ArgoCD, GitHub Actions, FastAPI</p></div>
               </div>
             </div>
           </div>
         </div>
+      </section>
 
-        <!-- Additional Achievements -->
-        <div class="row g-4">
-          <div class="col-lg-6">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <h5 class="fw-bold mb-3"><i class="bi bi-trophy-fill text-warning me-2"></i>Competitive Programming</h5>
-                <ul class="list-unstyled mb-0">
-                  <li class="mb-2 text-secondary-gray">
-                    <i class="bi bi-check-circle text-success me-2"></i>
-                    <strong>300+ Problems Solved</strong> across LeetCode, GeeksForGeeks, CodeForces, and HackerRank
-                  </li>
-                  <li class="mb-2 text-secondary-gray">
-                    <i class="bi bi-check-circle text-success me-2"></i>
-                    Strong foundation in Data Structures & Algorithms, Dynamic Programming, and Graph Theory
-                  </li>
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="container-narrow">
+          <div class="section-head center reveal">
+            <span class="eyebrow">Experience</span>
+            <h2 class="section-title">Career &amp; education</h2>
+            <p class="section-sub">Five years of shipping AI and data platforms for enterprise clients.</p>
+          </div>
+
+          <div class="timeline">
+            <div class="tl-item reveal">
+              <div class="tl-dot"><i class="bi bi-briefcase"></i></div>
+              <article class="card-x tl-card">
+                <div class="tl-head">
+                  <div>
+                    <h3>Senior AI/ML &amp; Data Engineer</h3>
+                    <div class="tl-org">Tata Consultancy Services · Gandhinagar, India</div>
+                  </div>
+                  <span class="tl-date current">May 2021 — Present</span>
+                </div>
+
+                <div class="tl-group">
+                  <h4><i class="bi bi-stars"></i> AI/ML Engineering</h4>
+                  <ul class="check-list">
+                    <li>Architected enterprise <strong>RAG</strong> solutions with LangChain, Pinecone, FastAPI and React — <strong>~60% faster</strong> internal knowledge search across <strong>10,000+ documents</strong></li>
+                    <li>Built custom <strong>MCP servers</strong> (FastMCP) exposing Salesforce Marketing Cloud campaigns, audiences, content and journeys as AI-callable tools</li>
+                    <li>Improved retrieval quality through embedding evaluation, chunking strategies, metadata filtering and re-ranking</li>
+                    <li>Deployed AI apps on <strong>Amazon EKS</strong> and built MLOps pipelines with SageMaker Pipelines, Lambda and Step Functions</li>
+                  </ul>
+                </div>
+
+                <div class="tl-group">
+                  <h4><i class="bi bi-diagram-3"></i> Data Engineering</h4>
+                  <ul class="check-list">
+                    <li>Team &amp; Tech Lead for 8–10 engineers; mentored 5+ juniors, <strong>accelerating onboarding by 40%</strong></li>
+                    <li>Optimised distributed PySpark ETL on AWS Glue processing <strong>1TB+ daily</strong> — up to <strong>40% faster</strong> execution</li>
+                    <li>Built Databricks &amp; Delta Lake pipelines with incremental, idempotent processing, schema evolution and OPTIMIZE tuning</li>
+                    <li>Data quality with Great Expectations across 200+ pipeline stages — <strong>85% fewer bad-data incidents</strong></li>
+                    <li>Orchestrated 30+ production pipelines with Airflow &amp; Step Functions; delivered an SCD Type-4 archival platform on AWS</li>
+                  </ul>
+                </div>
+
+                <div class="tl-group">
+                  <h4><i class="bi bi-cloud-check"></i> Cloud &amp; DevOps</h4>
+                  <ul class="check-list">
+                    <li>Led FinOps optimisation delivering <strong>$120K+ in annual cloud savings</strong> with no SLA impact</li>
+                    <li>CI/CD with GitHub Actions &amp; CodePipeline — release cycles cut from days to <strong>under 2 hours</strong></li>
+                    <li>Migrated CloudFormation to CDK &amp; Terraform — <strong>3× faster</strong> environment provisioning</li>
+                    <li>50+ workloads on EKS/ECS with Helm and ArgoCD GitOps — <strong>45% fewer deployment errors</strong></li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <div class="tl-item reveal">
+              <div class="tl-dot"><i class="bi bi-code-slash"></i></div>
+              <article class="card-x tl-card">
+                <div class="tl-head">
+                  <div>
+                    <h3>Full Stack Developer Intern</h3>
+                    <div class="tl-org">Softvan Pvt. Ltd. · Ahmedabad, India</div>
+                  </div>
+                  <span class="tl-date">Apr 2019 — Mar 2020</span>
+                </div>
+                <ul class="check-list">
+                  <li>Built an Enterprise Administration System (Spring MVC, Hibernate, MySQL) automating HR workflows for <strong>200+ users</strong></li>
+                  <li>Developed a crop-disease prediction app with Flask, OpenCV and a CNN classifier at <strong>~85% accuracy</strong></li>
+                  <li>Performed EDA with Pandas, NumPy and Plotly to drive feature engineering for the ML model</li>
                 </ul>
-              </div>
+              </article>
             </div>
-          </div>
 
-          <div class="col-lg-6">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <h5 class="fw-bold mb-3"><i class="bi bi-star-fill text-warning me-2"></i>Additional Achievements</h5>
-                <ul class="list-unstyled mb-0">
-                  <li class="mb-2 text-secondary-gray">
-                    <i class="bi bi-check-circle text-success me-2"></i>
-                    <strong>Qualified GATE CSE</strong> with 34/100 marks
-                  </li>
-                  <li class="mb-2 text-secondary-gray">
-                    <i class="bi bi-check-circle text-success me-2"></i>
-                    <strong>DMCP, C-DAC</strong> - Advanced Computing Certification
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-5 bg-section-light">
-      <div class="container">
-        <div class="section-header text-center mb-5">
-          <h2 class="display-5 fw-bold mb-2"><i class="bi bi-envelope"></i> Let's Connect</h2>
-          <p class="lead text-muted">I'd love to hear about your project and discuss opportunities for collaboration</p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-lg-6">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <h4 class="card-title fw-bold mb-4"><i class="bi bi-chat-dots text-danger me-2"></i>Send a Message</h4>
-                <form id="contactForm" onsubmit="return handleFormSubmit(event)">
-                  <div class="form-group">
-                    <label for="nameInput" class="form-label">Full Name</label>
-                    <input type="text" class="form-control form-control-lg" id="nameInput" name="name" placeholder="Your Full Name" required>
+            <div class="tl-item reveal">
+              <div class="tl-dot"><i class="bi bi-mortarboard"></i></div>
+              <article class="card-x tl-card">
+                <div class="tl-head">
+                  <div>
+                    <h3>B.E. in Information Technology</h3>
+                    <div class="tl-org">L.D. College of Engineering (GTU) · Ahmedabad, India</div>
                   </div>
-                  <div class="form-group">
-                    <label for="emailInput" class="form-label">Professional Email</label>
-                    <input type="email" class="form-control form-control-lg" id="emailInput" name="email" placeholder="your.email@company.com" required>
-                  </div>
-                  <div class="form-group">
-                    <label for="subjectInput" class="form-label">Subject</label>
-                    <input type="text" class="form-control form-control-lg" id="subjectInput" name="subject" placeholder="Project Inquiry / Collaboration" required>
-                  </div>
-                  <div class="form-group">
-                    <label for="messageInput" class="form-label">Message</label>
-                    <textarea class="form-control form-control-lg" id="messageInput" name="message" rows="6" placeholder="Please describe your project requirements..." required></textarea>
-                  </div>
-                  <button type="submit" class="btn btn-danger btn-lg w-100" id="submitBtn"><i class="bi bi-send me-2"></i> Send Message</button>
-                </form>
-                <div id="submitMessage" class="alert mt-4 d-none" role="alert"></div>
-                
-                <script>
-                  async function handleFormSubmit(event) {
-                    event.preventDefault();
-                    console.log('Form submitted!');
-                    
-                    const formData = {
-                      name: document.getElementById('nameInput').value,
-                      email: document.getElementById('emailInput').value,
-                      subject: document.getElementById('subjectInput').value,
-                      message: document.getElementById('messageInput').value
-                    };
-                    
-                    console.log('Form data:', formData);
-                    
-                    const submitBtn = document.getElementById('submitBtn');
-                    const submitMessage = document.getElementById('submitMessage');
-                    const originalBtnText = submitBtn.innerHTML;
-                    
-                    submitBtn.disabled = true;
-                    submitBtn.innerHTML = '<i class="bi bi-hourglass-split me-2"></i> Sending...';
-                    
-                    try {
-                      console.log('Sending to http://localhost:8000/send-email');
-                      
-                      const response = await fetch('http://localhost:8000/send-email', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify(formData)
-                      });
-                      
-                      console.log('Response status:', response.status);
-                      const result = await response.json();
-                      console.log('Response:', result);
-                      
-                      if (result.success) {
-                        submitMessage.className = 'alert alert-success mt-4';
-                        submitMessage.innerHTML = '<i class="bi bi-check-circle me-2"></i> Thank you! Your message has been sent successfully. I\'ll get back to you soon!';
-                        submitMessage.classList.remove('d-none');
-                        document.getElementById('contactForm').reset();
-                      } else {
-                        throw new Error(result.message);
-                      }
-                    } catch (error) {
-                      console.error('Error:', error);
-                      submitMessage.className = 'alert alert-danger mt-4';
-                      submitMessage.innerHTML = '<i class="bi bi-exclamation-triangle me-2"></i> Failed to send. Please email me directly at niravpanchal9980@gmail.com';
-                      submitMessage.classList.remove('d-none');
-                    } finally {
-                      submitBtn.disabled = false;
-                      submitBtn.innerHTML = originalBtnText;
-                      setTimeout(() => submitMessage.classList.add('d-none'), 5000);
-                    }
-                    
-                    return false;
-                  }
-                </script>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card border-0 shadow-lg h-100">
-              <div class="card-body p-4">
-                <h4 class="card-title fw-bold mb-4"><i class="bi bi-telephone text-danger me-2"></i>Connect Via</h4>
-                <div class="d-flex flex-column gap-3">
-                  <a href="https://www.linkedin.com/in/niravpanchal11" target="_blank" class="btn btn-outline-danger btn-lg text-start p-3" style="justify-content: flex-start;">
-                    <i class="bi bi-linkedin me-3 fs-5"></i>
-                    <div class="text-start">
-                      <strong>LinkedIn</strong>
-                      <p class="small text-muted mb-0">linkedin.com/in/niravpanchal11</p>
-                    </div>
-                  </a>
-                  <a href="https://github.com/niravpanchal11" target="_blank" class="btn btn-outline-danger btn-lg text-start p-3" style="justify-content: flex-start;">
-                    <i class="bi bi-github me-3 fs-5"></i>
-                    <div class="text-start">
-                      <strong>GitHub</strong>
-                      <p class="small text-muted mb-0">github.com/niravpanchal11</p>
-                    </div>
-                  </a>
-                  <a href="https://www.instagram.com/niravpanchal.11" target="_blank" class="btn btn-outline-danger btn-lg text-start p-3" style="justify-content: flex-start;">
-                    <i class="bi bi-instagram me-3 fs-5"></i>
-                    <div class="text-start">
-                      <strong>Instagram</strong>
-                      <p class="small text-muted mb-0">@niravpanchal.11</p>
-                    </div>
-                  </a>
-                  <a href="mailto:niravpanchal9980@gmail.com" class="btn btn-outline-danger btn-lg text-start p-3" style="justify-content: flex-start;">
-                    <i class="bi bi-envelope-at me-3 fs-5"></i>
-                    <div class="text-start">
-                      <strong>Email</strong>
-                      <p class="small text-muted mb-0">niravpanchal9980@gmail.com</p>
-                    </div>
-                  </a>
-                  <a href="https://wa.me/919157159663?text=Hi%20Nirav%2C%20I'd%20like%20to%20discuss%20a%20project%20with%20you" target="_blank" class="btn btn-outline-danger btn-lg text-start p-3" style="justify-content: flex-start;">
-                    <i class="bi bi-whatsapp me-3 fs-5"></i>
-                    <div class="text-start">
-                      <strong>WhatsApp</strong>
-                      <p class="small text-muted mb-0">+91 9157159663</p>
-                    </div>
-                  </a>
-                  <div class="btn btn-outline-danger btn-lg text-start p-3" disabled>
-                    <i class="bi bi-telephone me-3 fs-5"></i>
-                    <div class="text-start">
-                      <strong>Phone</strong>
-                      <p class="small text-muted mb-0">+91 9157159663</p>
-                    </div>
-                  </div>
+                  <span class="tl-date">2017 — 2021</span>
                 </div>
+                <p>Graduated with a <strong>CGPA of 9.1</strong> (CPI 8.0), with a strong foundation in data structures, algorithms, databases and software engineering.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
 
-                <div class="mt-4 pt-4 border-top">
-                  <h5 class="fw-bold mb-3 text-primary-dark">Availability</h5>
-                  <p class="mb-2 text-secondary-gray"><i class="bi bi-check-circle text-success me-2"></i> <strong>Open to Opportunities</strong></p>
-                  <p class="mb-2 text-secondary-gray"><i class="bi bi-check-circle text-success me-2"></i> Available for Consulting</p>
-                  <p class="mb-0 text-secondary-gray"><i class="bi bi-check-circle text-success me-2"></i> Freelance Projects Welcomed</p>
+      <!-- Skills -->
+      <section id="skills" class="section section-alt">
+        <div class="container-narrow">
+          <div class="section-head center reveal">
+            <span class="eyebrow">Skills</span>
+            <h2 class="section-title">Technical toolkit</h2>
+            <p class="section-sub">The stack I use to build, ship and operate AI and data platforms.</p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="card-x hoverable skill-card reveal">
+              <div class="skill-top"><div class="comp-icon"><i class="bi bi-stars"></i></div><h3>AI / ML &amp; GenAI</h3></div>
+              <div class="tags"><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">LLM APIs</span><span class="tag">MCP / FastMCP</span><span class="tag">Agentic AI</span><span class="tag">Pinecone</span><span class="tag">Hugging Face</span><span class="tag">Amazon Bedrock</span><span class="tag">SageMaker</span><span class="tag">TensorFlow</span></div>
+            </div>
+            <div class="card-x hoverable skill-card reveal">
+              <div class="skill-top"><div class="comp-icon"><i class="bi bi-diagram-3"></i></div><h3>Data Engineering</h3></div>
+              <div class="tags"><span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Apache Airflow</span><span class="tag">AWS Glue</span><span class="tag">AWS EMR</span><span class="tag">Athena</span><span class="tag">Redshift</span><span class="tag">Great Expectations</span></div>
+            </div>
+            <div class="card-x hoverable skill-card reveal">
+              <div class="skill-top"><div class="comp-icon"><i class="bi bi-cloud-check"></i></div><h3>Cloud &amp; DevOps</h3></div>
+              <div class="tags"><span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">AWS CDK</span><span class="tag">Docker</span><span class="tag">Kubernetes / EKS</span><span class="tag">ArgoCD</span><span class="tag">GitHub Actions</span><span class="tag">Splunk</span><span class="tag">QuickSight</span></div>
+            </div>
+            <div class="card-x hoverable skill-card reveal">
+              <div class="skill-top"><div class="comp-icon"><i class="bi bi-braces"></i></div><h3>Languages</h3></div>
+              <div class="tags"><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">SQL</span><span class="tag">PL/SQL</span></div>
+            </div>
+            <div class="card-x hoverable skill-card reveal">
+              <div class="skill-top"><div class="comp-icon"><i class="bi bi-hdd-network"></i></div><h3>Web &amp; APIs</h3></div>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">ReactJS</span><span class="tag">REST APIs</span><span class="tag">Async Python</span><span class="tag">Microservices</span></div>
+            </div>
+            <div class="card-x hoverable skill-card reveal">
+              <div class="skill-top"><div class="comp-icon"><i class="bi bi-database"></i></div><h3>Databases</h3></div>
+              <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">AWS RDS</span><span class="tag">Aurora</span><span class="tag">DynamoDB</span><span class="tag">Vector DBs</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container-narrow">
+          <div class="section-head center reveal">
+            <span class="eyebrow">Projects</span>
+            <h2 class="section-title">Selected work</h2>
+            <p class="section-sub">Enterprise case studies and personal projects.</p>
+          </div>
+
+          <div class="cases-grid">
+            <article class="card-x hoverable case-card reveal">
+              <div class="case-top"><div class="comp-icon"><i class="bi bi-search"></i></div><span class="case-metric">~60% faster search</span></div>
+              <div class="project-kicker">Generative AI · Enterprise</div>
+              <h3>Enterprise RAG Knowledge Assistant</h3>
+              <p>Document ingestion, chunking, vector indexing and grounded answers over 10,000+ internal documents, with re-ranking and metadata filtering to reduce hallucinations.</p>
+              <div class="tags"><span class="tag">LangChain</span><span class="tag">Pinecone</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">EKS</span></div>
+            </article>
+            <article class="card-x hoverable case-card reveal">
+              <div class="case-top"><div class="comp-icon"><i class="bi bi-plug"></i></div><span class="case-metric">Reusable AI tools</span></div>
+              <div class="project-kicker">Agentic AI · Integrations</div>
+              <h3>MCP Servers for Salesforce Marketing Cloud</h3>
+              <p>Custom FastMCP servers exposing campaigns, audiences, Email/SMS content blocks and journeys as standard AI-callable tools — no more one-off integrations for each agent.</p>
+              <div class="tags"><span class="tag">FastMCP</span><span class="tag">Python</span><span class="tag">LLMs</span><span class="tag">SFMC APIs</span></div>
+            </article>
+            <article class="card-x hoverable case-card reveal">
+              <div class="case-top"><div class="comp-icon"><i class="bi bi-archive"></i></div><span class="case-metric">100+ tables automated</span></div>
+              <div class="project-kicker">Data Engineering · AWS</div>
+              <h3>SCD Data Platform &amp; Archival</h3>
+              <p>SCD Type-4 archival of Salesforce and warehouse data plus a metadata-driven PL/SQL framework for SCD Type-1/2 across 100+ tables, orchestrated with Airflow.</p>
+              <div class="tags"><span class="tag">Step Functions</span><span class="tag">AppFlow</span><span class="tag">S3</span><span class="tag">Airflow</span><span class="tag">PL/SQL</span></div>
+            </article>
+          </div>
+
+          <div class="projects-grid">
+            <article class="card-x hoverable project-card reveal">
+              <div class="project-media"><img src="./image/workanalytics.jpg" alt="Work Analytics application" loading="lazy"></div>
+              <div class="project-body">
+                <div class="project-kicker">Computer Vision · Dec 2020 – Mar 2021</div>
+                <h3>Work Analytics</h3>
+                <p>Productivity-monitoring app with a custom CNN for facial attention detection — real-time inference at 30 FPS with 88% validation accuracy, generating individual performance reports.</p>
+                <div class="tags"><span class="tag">Spring Boot</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span><span class="tag">Deep Learning</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/niravpanchal11/WorkAnalytics" class="btn-x btn-x-ghost btn-x-sm" target="_blank" rel="noopener"><i class="bi bi-github"></i> Source code</a>
                 </div>
               </div>
+            </article>
+            <article class="card-x hoverable project-card reveal">
+              <div class="project-media"><img src="./image/employeeadministrationsystem.png" alt="Enterprise Administration System illustration" loading="lazy"></div>
+              <div class="project-body">
+                <div class="project-kicker">Full Stack · Softvan internship</div>
+                <h3>Enterprise Administration System</h3>
+                <p>A full-stack HR platform automating onboarding, attendance tracking and resource allocation for 200+ users.</p>
+                <div class="tags"><span class="tag">J2EE</span><span class="tag">Spring MVC</span><span class="tag">Hibernate</span><span class="tag">MySQL</span><span class="tag">Bootstrap</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/niravpanchal11" class="btn-x btn-x-ghost btn-x-sm" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications" class="section section-alt">
+        <div class="container-narrow">
+          <div class="section-head center reveal">
+            <span class="eyebrow">Credentials</span>
+            <h2 class="section-title">Certifications &amp; achievements</h2>
+            <p class="section-sub">Industry-recognised validation of data, cloud and AI expertise.</p>
+          </div>
+
+          <div class="certs-grid">
+            <div class="card-x hoverable cert-card reveal">
+              <div class="cert-top"><div class="cert-badge databricks"><i class="bi bi-layers-fill"></i></div><span class="cert-code">Associate</span></div>
+              <h3>Databricks Certified Data Engineer Associate</h3>
+              <div class="cert-issuer">Databricks</div>
+              <p>Building ETL pipelines on the Databricks Lakehouse with Spark SQL, PySpark, Delta Lake and Workflows.</p>
+              <a class="cert-link" href="https://www.linkedin.com/in/niravpanchal11/details/certifications/" target="_blank" rel="noopener">View credential <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+            <div class="card-x hoverable cert-card reveal">
+              <div class="cert-top"><div class="cert-badge"><i class="bi bi-amazon"></i></div><span class="cert-code">DEA-C01</span></div>
+              <h3>AWS Certified Data Engineer – Associate</h3>
+              <div class="cert-issuer">Amazon Web Services</div>
+              <p>Designing, building, securing and maintaining data engineering solutions on AWS.</p>
+              <a class="cert-link" href="https://www.credly.com/badges/449584f8-1c45-424d-bbef-3ef803aa3172/public_url" target="_blank" rel="noopener">Verify credential <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+            <div class="card-x hoverable cert-card reveal">
+              <div class="cert-top"><div class="cert-badge"><i class="bi bi-amazon"></i></div><span class="cert-code">DVA-C02</span></div>
+              <h3>AWS Certified Developer – Associate</h3>
+              <div class="cert-issuer">Amazon Web Services</div>
+              <p>Developing, deploying and debugging cloud-based applications using AWS services.</p>
+              <a class="cert-link" href="https://www.credly.com/badges/4d1ac376-cba4-412c-9c3d-c1d64e18d64a/public_url" target="_blank" rel="noopener">Verify credential <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+            <div class="card-x hoverable cert-card reveal">
+              <div class="cert-top"><div class="cert-badge"><i class="bi bi-amazon"></i></div><span class="cert-code">AIF-C01</span></div>
+              <h3>AWS Certified AI Practitioner</h3>
+              <div class="cert-issuer">Amazon Web Services</div>
+              <p>AI/ML and generative AI concepts, AWS AI services and responsible AI practices.</p>
+              <a class="cert-link" href="https://www.credly.com/badges/2a17b722-0583-467e-b3a7-27cd2df924e1/public_url" target="_blank" rel="noopener">Verify credential <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+
+          <div class="achievements">
+            <div class="card-x achievement reveal">
+              <div class="comp-icon"><i class="bi bi-trophy"></i></div>
+              <div><h3>300+ DSA problems</h3><p>Solved across LeetCode, GeeksforGeeks, Codeforces and HackerRank.</p></div>
+            </div>
+            <div class="card-x achievement reveal">
+              <div class="comp-icon"><i class="bi bi-mortarboard"></i></div>
+              <div><h3>Qualified GATE CSE</h3><p>Graduate Aptitude Test in Engineering, Computer Science.</p></div>
+            </div>
+            <div class="card-x achievement reveal">
+              <div class="comp-icon"><i class="bi bi-award"></i></div>
+              <div><h3>DMCP, C-DAC</h3><p>Advanced computing certification from C-DAC.</p></div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-4">
-      <div class="container">
-        <div class="row align-items-center g-3">
-          <div class="col-md-6 text-start">
-            <div class="social-links">
-              <a href="https://linkedin.com/in/niravpanchal11" target="_blank" class="text-white me-3" title="LinkedIn">
-                <i class="bi bi-linkedin"></i>
-              </a>
-              <a href="https://github.com/niravpanchal11" target="_blank" class="text-white me-3" title="GitHub">
-                <i class="bi bi-github"></i>
-              </a>
-              <a href="https://medium.com/@niravpanchal11" target="_blank" class="text-white me-3" title="Medium">
-                <i class="bi bi-medium"></i>
-              </a>
-              <a href="https://instagram.com/niravpanchal.11" target="_blank" class="text-white me-3" title="Instagram">
-                <i class="bi bi-instagram"></i>
-              </a>
-              <a href="mailto:niravpanchal9980@gmail.com" target="_blank" class="text-white" title="Email">
-                <i class="bi bi-envelope"></i>
-              </a>
+      <!-- Competitive programming -->
+      <section id="competitive-programming" class="section">
+        <div class="container-narrow">
+          <div class="section-head center reveal">
+            <span class="eyebrow">Problem solving</span>
+            <h2 class="section-title">Coding profiles</h2>
+            <p class="section-sub">Keeping algorithmic thinking sharp across competitive programming platforms.</p>
+          </div>
+
+          <div class="profiles-grid reveal">
+            <a class="card-x hoverable profile-card" href="https://leetcode.com/u/niravpanchal/" target="_blank" rel="noopener">
+              <img src="./image/icons/social/leetcode.svg" alt="" loading="lazy"><strong>LeetCode</strong><span>Problem solving</span><i class="bi bi-arrow-up-right arrow"></i>
+            </a>
+            <a class="card-x hoverable profile-card" href="https://auth.geeksforgeeks.org/user/niravpanchal11/" target="_blank" rel="noopener">
+              <img src="./image/icons/social/geeks-for-geeks.svg" alt="" loading="lazy"><strong>GeeksforGeeks</strong><span>DSA practice</span><i class="bi bi-arrow-up-right arrow"></i>
+            </a>
+            <a class="card-x hoverable profile-card" href="https://codeforces.com/profile/Nirav_11" target="_blank" rel="noopener">
+              <img src="./image/icons/social/codeforces.svg" alt="" loading="lazy"><strong>Codeforces</strong><span>Competitive</span><i class="bi bi-arrow-up-right arrow"></i>
+            </a>
+            <a class="card-x hoverable profile-card" href="https://www.hackerrank.com/profile/niravpanchal11" target="_blank" rel="noopener">
+              <img src="./image/icons/social/hackerrank.svg" alt="" loading="lazy"><strong>HackerRank</strong><span>Challenges</span><i class="bi bi-arrow-up-right arrow"></i>
+            </a>
+            <a class="card-x hoverable profile-card" href="https://www.codechef.com/users/nirav_11" target="_blank" rel="noopener">
+              <img src="./image/icons/social/codechef.svg" alt="" loading="lazy"><strong>CodeChef</strong><span>Contests</span><i class="bi bi-arrow-up-right arrow"></i>
+            </a>
+            <a class="card-x hoverable profile-card" href="https://www.hackerearth.com/@niravpanchal9980" target="_blank" rel="noopener">
+              <img src="./image/icons/social/hackerearth.svg" alt="" loading="lazy"><strong>HackerEarth</strong><span>Competitions</span><i class="bi bi-arrow-up-right arrow"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section section-alt">
+        <div class="container-narrow">
+          <div class="section-head center reveal">
+            <span class="eyebrow">Contact</span>
+            <h2 class="section-title">Let's work together</h2>
+            <p class="section-sub">Hiring for AI/ML or data engineering, or have a project in mind? I'd love to hear about it.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="card-x contact-info reveal">
+              <h3>Contact details</h3>
+              <p>The fastest way to reach me is by email or LinkedIn.</p>
+              <div class="contact-list">
+                <a class="contact-row" href="mailto:niravpanchal9980@gmail.com">
+                  <div class="comp-icon"><i class="bi bi-envelope"></i></div>
+                  <div><strong>Email</strong><span>niravpanchal9980@gmail.com</span></div>
+                </a>
+                <a class="contact-row" href="https://www.linkedin.com/in/niravpanchal11" target="_blank" rel="noopener">
+                  <div class="comp-icon"><i class="bi bi-linkedin"></i></div>
+                  <div><strong>LinkedIn</strong><span>linkedin.com/in/niravpanchal11</span></div>
+                </a>
+                <a class="contact-row" href="https://github.com/niravpanchal11" target="_blank" rel="noopener">
+                  <div class="comp-icon"><i class="bi bi-github"></i></div>
+                  <div><strong>GitHub</strong><span>github.com/niravpanchal11</span></div>
+                </a>
+                <a class="contact-row" href="https://wa.me/919157159663?text=Hi%20Nirav%2C%20I%27d%20like%20to%20connect%20with%20you" target="_blank" rel="noopener">
+                  <div class="comp-icon"><i class="bi bi-whatsapp"></i></div>
+                  <div><strong>WhatsApp / Phone</strong><span>+91 9157159663</span></div>
+                </a>
+                <div class="contact-row">
+                  <div class="comp-icon"><i class="bi bi-geo-alt"></i></div>
+                  <div><strong>Location</strong><span>Gandhinagar, Gujarat, India</span></div>
+                </div>
+              </div>
+              <div class="availability">
+                <span class="tag"><i class="bi bi-check2"></i> Open to opportunities</span>
+                <span class="tag"><i class="bi bi-check2"></i> Consulting</span>
+                <span class="tag"><i class="bi bi-check2"></i> Freelance</span>
+              </div>
+            </div>
+
+            <div class="card-x contact-form reveal">
+              <h3>Send a message</h3>
+              <p>I usually reply within a day or two.</p>
+              <form id="contactForm" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="nameInput">Full name</label>
+                    <input type="text" id="nameInput" name="name" placeholder="Jane Doe" autocomplete="name" required>
+                  </div>
+                  <div class="field">
+                    <label for="emailInput">Email</label>
+                    <input type="email" id="emailInput" name="email" placeholder="jane@company.com" autocomplete="email" required>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="subjectInput">Subject</label>
+                  <input type="text" id="subjectInput" name="subject" placeholder="Role / project inquiry" required>
+                </div>
+                <div class="field">
+                  <label for="messageInput">Message</label>
+                  <textarea id="messageInput" name="message" rows="6" placeholder="Tell me a bit about what you have in mind…" required></textarea>
+                </div>
+                <button type="submit" class="btn-x btn-x-primary" id="submitBtn" style="width:100%;"><i class="bi bi-send"></i> Send message</button>
+                <div id="submitMessage" class="form-alert" role="status" aria-live="polite"></div>
+              </form>
             </div>
           </div>
-          <div class="col-md-6 text-end">
-            <p class="mb-2">Designed & Developed with <i class="bi bi-heart-fill text-danger"></i> by Nirav Panchal</p>
-            <p class="small text-muted mb-0">&copy; 2026 Nirav Panchal. All Rights Reserved.</p>
-          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <footer class="site-footer">
+      <div class="container-narrow">
+        <p>&copy; <span id="year">2026</span> Nirav Panchal. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/niravpanchal11" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/niravpanchal11" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://medium.com/@niravpanchal11" target="_blank" rel="noopener" aria-label="Medium"><i class="bi bi-medium"></i></a>
+          <a href="https://instagram.com/niravpanchal.11" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="mailto:niravpanchal9980@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
         </div>
       </div>
     </footer>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer crossorigin></script>
-    <!-- Theme Toggle JavaScript -->
-    <script src="./js/theme-toggle.js?v=1.0" defer></script>
-    <!-- Chatbot JavaScript -->
-    <script src="./js/chatbot.js" defer></script>
+    <script>
+      // Backend base URL: same origin when served by FastAPI, localhost when opened as a file
+      window.API_BASE = location.protocol === 'file:' ? 'http://localhost:8000' : '';
+    </script>
+    <script src="./js/portfolio.js?v=2.0" defer></script>
+    <script src="./js/chatbot.js?v=2.0" defer></script>
   </body>
 </html>
