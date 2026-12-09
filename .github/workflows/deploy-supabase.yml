@@ -1,0 +1,81 @@
+name: Deploy Supabase Edge Functions
+
+# Deploys the portfolio backend (chatbot + contact form) to Supabase.
+#
+# Required repository secrets (Settings -> Secrets and variables -> Actions):
+#   SUPABASE_URL              https://<project-ref>.supabase.co  (project ref is derived from it)
+#   SUPABASE_ACCESS_TOKEN     personal access token from https://supabase.com/dashboard/account/tokens
+#   SUPABASE_PUBLISHABLE_KEY  publishable key (SUPASE_PUBLISHABLE_KEY also accepted) (sb_publishable_...) — callers must send it as `apikey`
+#   SENDER_EMAIL              Gmail address used to send contact-form mail
+#   SENDER_PASSWORD           Gmail app password for SENDER_EMAIL
+#   RECIPIENT_EMAIL           where contact-form mail is delivered
+# Optional repository variable:
+#   ALLOWED_ORIGINS           comma-separated site origins for CORS (default "*")
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "supabase/**"
+      - ".github/workflows/deploy-supabase.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-supabase
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Resolve project ref
+        id: ref
+        run: |
+          if [ -z "$SUPABASE_ACCESS_TOKEN" ]; then
+            echo "::error::Missing SUPABASE_ACCESS_TOKEN repository secret (create one at https://supabase.com/dashboard/account/tokens)."
+            exit 1
+          fi
+          ref=$(echo "$SUPABASE_URL" | sed -E 's#^https?://([^.]+)\.supabase\.co/?.*$#\1#')
+          if [ -z "$ref" ] || [ "$ref" = "$SUPABASE_URL" ]; then
+            echo "::error::SUPABASE_URL secret must look like https://<project-ref>.supabase.co"
+            exit 1
+          fi
+          echo "project_ref=$ref" >> "$GITHUB_OUTPUT"
+
+      - name: Set function secrets
+        env:
+          PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY || secrets.SUPASE_PUBLISHABLE_KEY }}
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          SENDER_PASSWORD: ${{ secrets.SENDER_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          ALLOWED_ORIGINS: ${{ vars.ALLOWED_ORIGINS }}
+        run: |
+          # Write to a temp env file so values never appear on the command line or in logs.
+          f=$(mktemp)
+          [ -n "$PUBLISHABLE_KEY" ] && echo "PORTFOLIO_API_KEY=$PUBLISHABLE_KEY" >> "$f"
+          [ -n "$SENDER_EMAIL" ]    && echo "SENDER_EMAIL=$SENDER_EMAIL" >> "$f"
+          [ -n "$SENDER_PASSWORD" ] && echo "SENDER_PASSWORD=$SENDER_PASSWORD" >> "$f"
+          [ -n "$RECIPIENT_EMAIL" ] && echo "RECIPIENT_EMAIL=$RECIPIENT_EMAIL" >> "$f"
+          echo "SMTP_SERVER=smtp.gmail.com" >> "$f"
+          echo "SMTP_PORT=465" >> "$f"
+          echo "ALLOWED_ORIGINS=${ALLOWED_ORIGINS:-*}" >> "$f"
+          supabase secrets set --project-ref "${{ steps.ref.outputs.project_ref }}" --env-file "$f"
+          rm -f "$f"
+          if [ -z "$SENDER_EMAIL" ] || [ -z "$SENDER_PASSWORD" ]; then
+            echo "::warning::SENDER_EMAIL / SENDER_PASSWORD secrets are not set — the contact form will report an error until they are."
+          fi
+
+      - name: Deploy functions
+        run: supabase functions deploy --project-ref "${{ steps.ref.outputs.project_ref }}" --use-api

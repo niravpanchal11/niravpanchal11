@@ -2,13 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Nirav Panchal — Senior AI/ML &amp; Data Engineer</title>
     <meta name="description" content="Nirav Panchal is a Senior AI/ML &amp; Data Engineer at TCS building RAG platforms, MCP servers, Databricks &amp; PySpark pipelines and MLOps on AWS. Databricks &amp; AWS certified.">
     <meta name="theme-color" content="#ffffff">
     <meta property="og:title" content="Nirav Panchal — Senior AI/ML &amp; Data Engineer">
     <meta property="og:description" content="GenAI · RAG · Agentic AI · Databricks · PySpark · AWS">
     <meta property="og:image" content="./image/my_profile_photo.jpg">
+    <link rel="icon" href="./image/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="./image/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="./image/apple-touch-icon.png">
 
     <!-- Apply saved theme before paint to avoid a flash -->
     <script>
@@ -43,6 +46,7 @@
           <li><a href="#projects">Projects</a></li>
           <li><a href="#certifications">Credentials</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li class="nav-resume-mobile"><a href="./ai_ml_data_engineer_resume_nirav_panchal.pdf" target="_blank" rel="noopener">Download resume <i class="bi bi-arrow-up-right"></i></a></li>
         </ul>
 
         <div class="nav-actions">
@@ -509,7 +513,6 @@
       </section>
     </main>
 
-
     <footer class="site-footer">
       <div class="container-narrow">
         <p>&copy; <span id="year">2026</span> Nirav Panchal. All rights reserved.</p>
@@ -523,11 +526,9 @@
       </div>
     </footer>
 
-    <script>
-      // Backend base URL: same origin when served by FastAPI, localhost when opened as a file
-      window.API_BASE = location.protocol === 'file:' ? 'http://localhost:8000' : '';
-    </script>
-    <script src="./js/portfolio.js?v=2.0" defer></script>
-    <script src="./js/chatbot.js?v=2.0" defer></script>
+    <!-- Backend endpoint config (rewritten for Supabase by the GitHub Pages deploy) -->
+    <script src="./js/config.js?v=3.0"></script>
+    <script src="./js/portfolio.js?v=3.0" defer></script>
+    <script src="./js/chatbot.js?v=3.0" defer></script>
   </body>
 </html>

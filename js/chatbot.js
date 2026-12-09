@@ -2,10 +2,17 @@
 (function () {
   "use strict";
 
-  var API = (window.API_BASE !== undefined ? window.API_BASE : "http://localhost:8000") + "/chat";
+  var CFG = window.PORTFOLIO_CONFIG || { API_BASE: "", API_KEY: "" };
+  var API = CFG.API_BASE + "/chat";
   var PHOTO = "./image/my_profile_photo.jpg";
   var SUGGESTIONS = ["What does Nirav do?", "AI/ML experience", "Data engineering", "Certifications", "How to contact?"];
   var GREETING = "Hi! 👋 I'm Nirav's assistant. Ask me about his AI/ML and data engineering work, skills, certifications or how to get in touch.";
+
+  function apiHeaders() {
+    var h = { "Content-Type": "application/json" };
+    if (CFG.API_KEY) { h.apikey = CFG.API_KEY; }
+    return h;
+  }
 
   function el(tag, cls, html) {
     var e = document.createElement(tag);
@@ -134,7 +141,7 @@
     try {
       var res = await fetch(API, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: apiHeaders(),
         body: JSON.stringify({ message: text })
       });
       if (!res.ok) throw new Error("HTTP " + res.status);

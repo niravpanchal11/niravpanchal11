@@ -1,0 +1,10 @@
+# Supabase project configuration for the portfolio backend.
+# Deployed by .github/workflows/deploy-supabase.yml.
+
+[functions.chat]
+# Called from a public website with the publishable key (not a user JWT),
+# so platform JWT verification is off and the key is checked in code (_shared/http.ts).
+verify_jwt = false
+
+[functions.send-email]
+verify_jwt = false
