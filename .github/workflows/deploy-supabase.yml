@@ -71,7 +71,7 @@ jobs:
           echo "SMTP_SERVER=smtp.gmail.com" >> "$f"
           echo "SMTP_PORT=465" >> "$f"
           echo "ALLOWED_ORIGINS=${ALLOWED_ORIGINS:-*}" >> "$f"
-          supabase secrets set --project-ref "${{ steps.ref.outputs.project_ref }}" --env-file "$f"
+          supabase secrets set --project-ref "${{ steps.ref.outputs.project_ref }}" --env-file "$f" --yes
           rm -f "$f"
           if [ -z "$SENDER_EMAIL" ] || [ -z "$SENDER_PASSWORD" ]; then
             echo "::warning::SENDER_EMAIL / SENDER_PASSWORD secrets are not set — the contact form will report an error until they are."
