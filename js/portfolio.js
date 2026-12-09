@@ -3,7 +3,8 @@
   'use strict';
 
   var root = document.documentElement;
-  var API = window.API_BASE || '';
+  var CFG = window.PORTFOLIO_CONFIG || { API_BASE: '', API_KEY: '' };
+  var API = CFG.API_BASE;
 
   // Theme toggle ---------------------------------------------------------
   var themeBtn = document.getElementById('themeToggle');
@@ -24,18 +25,26 @@
   var menuBtn = document.getElementById('menuToggle');
   var links = document.getElementById('navLinks');
   if (menuBtn && links) {
-    menuBtn.addEventListener('click', function () {
-      var open = links.classList.toggle('open');
+    var setMenu = function (open) {
+      links.classList.toggle('open', open);
+      document.body.classList.toggle('menu-open', open);
       menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       menuBtn.innerHTML = open ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>';
+    };
+    menuBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setMenu(!links.classList.contains('open'));
     });
-    links.addEventListener('click', function (e) {
-      if (e.target.closest('a')) {
-        links.classList.remove('open');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.innerHTML = '<i class="bi bi-list"></i>';
-      }
+    links.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    // Close on outside tap, Esc, or when resizing up to desktop
+    document.addEventListener('click', function (e) {
+      if (links.classList.contains('open') && !e.target.closest('#navLinks')) setMenu(false);
     });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+    });
+    window.matchMedia('(min-width: 992px)').addEventListener('change', function (mq) { if (mq.matches) setMenu(false); });
   }
 
   var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
@@ -113,7 +122,9 @@
       try {
         var res = await fetch(API + '/send-email', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: CFG.API_KEY
+            ? { 'Content-Type': 'application/json', apikey: CFG.API_KEY }
+            : { 'Content-Type': 'application/json' },
           body: JSON.stringify(data)
         });
         var result = await res.json();

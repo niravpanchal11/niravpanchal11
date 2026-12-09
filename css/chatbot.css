@@ -147,3 +147,21 @@
 @media (prefers-reduced-motion: reduce) {
   .chatbot-container, .chatbot-message { transition: none; animation: none; }
 }
+
+/* Responsive refinements ------------------------------------------------ */
+@media (max-width: 991px) {
+  .chatbot-input { font-size: 16px; } /* prevent iOS zoom on focus */
+}
+@media (max-width: 520px) {
+  #chatbot-widget { right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); }
+  .chatbot-toggle { width: 52px; height: 52px; border-radius: 16px; font-size: 1.25rem; }
+  .chatbot-container { height: 100dvh; padding-bottom: env(safe-area-inset-bottom); }
+  .chatbot-header { padding-top: max(16px, env(safe-area-inset-top)); }
+}
+/* Landscape phones / short screens: keep panel within the viewport */
+@media (max-height: 560px) and (min-width: 521px) {
+  .chatbot-container { height: calc(100vh - 96px); bottom: 66px; }
+  .chatbot-footnote { display: none; }
+}
+/* Hide launcher while mobile nav menu is open */
+body.menu-open #chatbot-widget { display: none; }

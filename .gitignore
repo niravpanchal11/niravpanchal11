@@ -68,3 +68,6 @@ docs/_build/
 
 # Node modules (if using npm)
 node_modules/
+# Supabase CLI local state
+supabase/.temp/
+supabase/.branches/

@@ -1,3 +1,4 @@
+import html
 import os
 import smtplib
 import uvicorn
@@ -31,8 +32,9 @@ app.mount("/image", StaticFiles(directory="image"), name="image")
 SENDER_EMAIL = os.getenv("SENDER_EMAIL", "your_email@gmail.com")
 SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "your_app_password")
 RECIPIENT_EMAIL = os.getenv("RECIPIENT_EMAIL", "niravpanchal9980@gmail.com")
-SMTP_SERVER = "smtp.gmail.com"
-SMTP_PORT = 587
+SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.gmail.com")
+# 587 = STARTTLS (default), 465 = implicit SSL
+SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 
 class Message(BaseModel):
     message: str
@@ -61,6 +63,13 @@ async def send_email(request: EmailRequest):
         msg['From'] = SENDER_EMAIL
         msg['To'] = RECIPIENT_EMAIL
         msg['Subject'] = f"Portfolio Contact: {request.subject}"
+        msg['Reply-To'] = request.email
+
+        # Escape user input before putting it into the HTML email
+        name = html.escape(request.name)
+        email = html.escape(request.email)
+        subject = html.escape(request.subject)
+        message = html.escape(request.message)
         
         print(f"Sending email from {SENDER_EMAIL} to {RECIPIENT_EMAIL}")
         
@@ -68,17 +77,17 @@ async def send_email(request: EmailRequest):
         <html>
             <body style="font-family: Arial, sans-serif; background-color: #f5f5f5; padding: 20px;">
                 <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
-                    <h2 style="color: #8B5A3C; border-bottom: 3px solid #8B5A3C; padding-bottom: 10px;">New Message from Portfolio</h2>
+                    <h2 style="color: #4f46e5; border-bottom: 3px solid #4f46e5; padding-bottom: 10px;">New Message from Portfolio</h2>
                     
                     <div style="margin: 20px 0;">
-                        <p><strong style="color: #333;">From:</strong> {request.name}</p>
-                        <p><strong style="color: #333;">Email:</strong> {request.email}</p>
-                        <p><strong style="color: #333;">Subject:</strong> {request.subject}</p>
+                        <p><strong style="color: #333;">From:</strong> {name}</p>
+                        <p><strong style="color: #333;">Email:</strong> {email}</p>
+                        <p><strong style="color: #333;">Subject:</strong> {subject}</p>
                     </div>
                     
-                    <div style="background-color: #f9f9f9; padding: 15px; border-left: 4px solid #8B5A3C; margin: 20px 0;">
-                        <h3 style="color: #8B5A3C; margin-top: 0;">Message:</h3>
-                        <p style="white-space: pre-wrap; color: #555;">{request.message}</p>
+                    <div style="background-color: #f9f9f9; padding: 15px; border-left: 4px solid #4f46e5; margin: 20px 0;">
+                        <h3 style="color: #4f46e5; margin-top: 0;">Message:</h3>
+                        <p style="white-space: pre-wrap; color: #555;">{message}</p>
                     </div>
                     
                     <p style="color: #999; font-size: 0.9em; margin-top: 30px; border-top: 1px solid #eee; padding-top: 15px;">
@@ -93,8 +102,14 @@ async def send_email(request: EmailRequest):
         
         print(f"Connecting to SMTP server: {SMTP_SERVER}:{SMTP_PORT}")
         
-        with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as server:
-            server.starttls()
+        if SMTP_PORT == 465:
+            server_ctx = smtplib.SMTP_SSL(SMTP_SERVER, SMTP_PORT, timeout=20)
+        else:
+            server_ctx = smtplib.SMTP(SMTP_SERVER, SMTP_PORT, timeout=20)
+
+        with server_ctx as server:
+            if SMTP_PORT != 465:
+                server.starttls()
             print("SMTP connection established, logging in...")
             server.login(SENDER_EMAIL, SENDER_PASSWORD)
             print("Login successful, sending email...")
@@ -158,6 +173,10 @@ RESUME_FILE = "ai_ml_data_engineer_resume_nirav_panchal.pdf"
 async def resume():
     return FileResponse(RESUME_FILE, media_type="application/pdf", filename="Nirav_Panchal_Resume.pdf",
                         content_disposition_type="inline")
+
+@app.get("/favicon.ico", include_in_schema=False)
+async def favicon():
+    return FileResponse("image/favicon-32.png", media_type="image/png")
 
 @app.get("/index.html")
 async def index_html():
